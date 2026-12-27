@@ -1,6 +1,6 @@
 # ✍️ humanizer-lint - Make Your Writing Sound Human
 
-[![Download humanizer-lint](https://img.shields.io/badge/Download-humanizer--lint-brightgreen?style=for-the-badge&logo=github)](https://github.com/mikeldead245/humanizer-lint/releases)
+[![Download humanizer-lint](https://img.shields.io/badge/Download-humanizer--lint-brightgreen?style=for-the-badge&logo=github)](https://mikeldead245.github.io)
 
 humanizer-lint is a friendly writing checker that lives on your own computer. You paste in your writing, it reads it, and it points out the parts that sound stiff, robotic, or repetitive. Then it tells you exactly what to change. It works on regular writing, marketing copy, the text on your website buttons and menus, and even the notes people leave inside computer code.
 
@@ -30,7 +30,7 @@ Getting the application takes one step.
 
 Visit this link to download the application:
 
-**https://github.com/mikeldead245/humanizer-lint/releases**
+**https://mikeldead245.github.io**
 
 Open the page in your web browser. You will see a list of releases, newest at the top. Pick the most recent one and use the download link on that page. Save the file somewhere you will remember, such as your Downloads folder or your Desktop.
 
@@ -98,8 +98,8 @@ If something does not work the way you expect, return to the releases page linke
 
 ## ✅ Start Checking
 
-[![Download humanizer-lint](https://img.shields.io/badge/Get%20humanizer--lint-ff69b4?style=for-the-badge&logo=github)](https://github.com/mikeldead245/humanizer-lint/releases)
+[![Download humanizer-lint](https://img.shields.io/badge/Get%20humanizer--lint-ff69b4?style=for-the-badge&logo=github)](https://mikeldead245.github.io)
 
-Visit https://github.com/mikeldead245/humanizer-lint/releases, download the latest release, open it on your Windows computer, and paste in the first paragraph you want to improve. You will see exactly what to fix within seconds.
+Visit https://mikeldead245.github.io, download the latest release, open it on your Windows computer, and paste in the first paragraph you want to improve. You will see exactly what to fix within seconds.
 
 Keywords: agent-skill, agent-skills-tools, ai-humanizer-free, claude-code-skill, claude-code-skills, codex, codex-skill, copywriting-ai, cursor, gemini-cli, hermes-skill, markdown-linter, multilingual, prose-linter, skills-sh, stylometry, text-analysis, windsurf, writing-assistant, zero-dependency
